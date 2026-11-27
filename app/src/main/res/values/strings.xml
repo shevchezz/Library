@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Library</string>
+
+    <string name="tvAuthorization">Authorization</string>
+    <string name="etLogin">Login</string>
+    <string name="etPassword">Password</string>
+    <string name="btnSignIn">Sign in</string>
+    <string name="btnSignUp">Sign up</string>
+
+    <string name="tvRegistration">Registration</string>
+    <string name="btnBack">Back</string>
+
+    <string name="btnAdd">Add Book</string>
+
+    <string name="etUrl">Link to photo (URL)</string>
+    <string name="btnShowPhoto">Show photo</string>
+    <string name="etTitle">Title</string>
+    <string name="etAuthor">Author</string>
+    <string name="etPages">Pages</string>
+    <string name="btnSave">Save</string>
+    <string name="btnDelete">Delete</string>
+    <string name="etSearch">Search</string>
+
+
+
+
+
+
+
+
+
+
+</resources>
